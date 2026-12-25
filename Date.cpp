@@ -30,10 +30,22 @@ void Date::afficher() const{
 
     std::cout<< jour_ <<"/"<< mois_ <<"/"<< annee_ <<std::endl;
 }
-Date::getjour() const{
+int Date::getjour() const{
     
     return jour_;
 }
+
+int Date::getmois() const{
+
+    return mois_;
+}
+
+int Date::getannee() const{
+
+    return annee_ ;
+}
+
+
 int Date::setjour(int jour){
 
  jour_ =jour ;

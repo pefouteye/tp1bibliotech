@@ -18,6 +18,10 @@ class Date{
 
         int getjour() const;
 
+        int getmois() const;
+
+        int getannee() const;
+
         int setjour(int jour);
         
 };

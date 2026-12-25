@@ -9,9 +9,9 @@ int main(){
     Autor q ;
     q = w ;  
     w.affiche();
-    std::cout<<q.getname()<<std::endl ;
-    w.setname(" henry");
-    std::cout<<" maintenant c'est : " << w.getname() <<std::endl;
+    std::cout<<q.getName()<<std::endl ;
+
+    std::cout<<" maintenant c'est : " << w.getName() <<std::endl;
 
     return 0;
 }

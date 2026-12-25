@@ -1,0 +1,8 @@
+# ninja log v7
+11	80	8198461636994766	CMakeFiles/main.cpp.dir/book.cpp.obj	bc5b2c3605f43130
+16	364	8198461637042740	CMakeFiles/main.cpp.dir/auteur.cpp.obj	6d31887b0a05765e
+5	360	8198478300007465	CMakeFiles/main.cpp.dir/date.cpp.obj	1f4fe94a3d2c4c0
+50	496	8198478499724980	CMakeFiles/tp1bibliotech.dir/Date.cpp.obj	a43106af68ee51e9
+43	537	8198478499644613	CMakeFiles/tp1bibliotech.dir/main.cpp.obj	c1898af54a658a3c
+56	546	8198478499768279	CMakeFiles/tp1bibliotech.dir/auteur.cpp.obj	f7f1f3ec20edfe59
+546	836	8198478504674368	tp1bibliotech.exe	d851d570681ec6f7

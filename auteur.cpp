@@ -5,16 +5,13 @@
  Autor::Autor(){
 
  }
- Autor::Autor(int id , std::string nom , std::string prenom , Date Datenaissance) : identifiant_numerique(id) , Nom_(nom) , Prenom_(prenom) , Datenaissance_(Datenaissance){
+ Autor::Autor(int id , const std::string& nom ,const std::string& prenom ,const Date& date_naissance) : identifiant_numerique(id) , nom_(nom) , prenom_(prenom) , date_naissance_(date_naissance){
 
         }
 
 void Autor::affiche () const{
-    std::cout<< "nom de l'auteur :"<< Nom_ <<std::endl;
+    std::cout<< "nom de l'auteur :"<< nom_ <<std::endl;
 }
-std::string Autor::getname() const{
-    return Nom_ ;
-}
-void Autor::setname(std::string name){
-    Nom_ = name ;
+std::string Autor::getName() const{
+    return nom_ ;
 }

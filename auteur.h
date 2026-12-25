@@ -7,18 +7,25 @@
 class Autor {
     private :
         int identifiant_numerique ;
-        std::string Nom_ ;
-        std::string Prenom_ ;
-        Date Datenaissance_ ;
+        std::string nom_ ;
+        std::string prenom_ ;
+        Date date_naissance_ ;
 
     public:
         Autor();
-        Autor(int id , std::string nom , std::string prenom , Date Datenaissance) ;
+        Autor(int id ,const std::string& nom ,const std::string& prenom , const Date& date_naissance) ;
+
+        
+        int getId() const;
+
+        std::string getName() const;
+
+        std::string getPrenom() const;
+
+        Date getdateNaissance() const;
 
         void affiche () const;
-        std::string getname() const;
-        void setname(std::string name);
-        
 
+        
 };
 #endif
