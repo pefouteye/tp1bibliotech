@@ -1,6 +1,8 @@
 #ifndef DATE_H 
 #define DATE_H
 
+#include <string>
+
 
 class Date{
 
@@ -11,10 +13,9 @@ class Date{
         bool isDate(int jour , int mois , int annee ) const;
     
     public:
+    //constructeurs
         Date() ;
-       Date(int jour , int mois , int annee );
-        
-        void afficher() const;
+        Date(int jour , int mois , int annee );
 
         int getjour() const;
 
@@ -22,7 +23,12 @@ class Date{
 
         int getannee() const;
 
-        int setjour(int jour);
+        
+       //methode
+        std::string afficher() const;
+
+       
+        
         
 };
 #endif

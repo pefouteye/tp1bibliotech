@@ -20,16 +20,13 @@ Date::Date(){
 }
 //constructeur
 Date::Date(int jour  , int mois , int annee) : jour_(jour),mois_(mois),annee_(annee) {
+
     if(!isDate(jour,mois,annee)){
         throw std::invalid_argument("Date invalide!!") ;
     }
    
 }
-//Methode
-void Date::afficher() const{
 
-    std::cout<< jour_ <<"/"<< mois_ <<"/"<< annee_ <<std::endl;
-}
 int Date::getjour() const{
     
     return jour_;
@@ -44,10 +41,8 @@ int Date::getannee() const{
 
     return annee_ ;
 }
+//Methode
+std::string Date::afficher() const{
 
-
-int Date::setjour(int jour){
-
- jour_ =jour ;
- return 0;
+    return std::to_string(jour_)+ "/" + std::to_string(mois_)+ "/" + std::to_string(annee_);
 }

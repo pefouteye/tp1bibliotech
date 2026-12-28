@@ -6,17 +6,18 @@
 
 class Autor {
     private :
-        int identifiant_numerique ;
+        std::string identifiant_numerique ;
         std::string nom_ ;
         std::string prenom_ ;
         Date date_naissance_ ;
 
     public:
+        //constructeur
         Autor();
-        Autor(int id ,const std::string& nom ,const std::string& prenom , const Date& date_naissance) ;
+        Autor(const std::string id ,const std::string& nom ,const std::string& prenom , const Date& date_naissance) ;
 
-        
-        int getId() const;
+        //getteurs
+        std::string getId() const;
 
         std::string getName() const;
 
@@ -24,7 +25,8 @@ class Autor {
 
         Date getdateNaissance() const;
 
-        void affiche () const;
+        //methode
+        std::string affiche () const;
 
         
 };
