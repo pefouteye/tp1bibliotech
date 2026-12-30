@@ -11,7 +11,7 @@ int main(){
     
     Autor w("E006","brolin","moffo",Date (5,4,2004)) ;
     Book livre5("black clover",Autor ("e0012","Ikaru","Nakamura",Date(14,2,1992)),"japonais","action",Date (02,11,2019),"45-879-989-789-421-06");
-    Book livre("black clover",Autor ("e0012","Ikaru","Nakamura",Date(14,2,1992)),"japonais","action",Date (02,11,2019),"45-879-989-789-421-01");
+    Book livre("bonjur",Autor ("e0012","Ikaru","Nakamura",Date(14,2,1992)),"japonais","action",Date (02,11,2019),"45-879-989-789-421-01");
     
     Lecteur  a("ml478","ambassa","toto");
     Lecteur t("er123","longla","pavel");
@@ -20,12 +20,10 @@ int main(){
     Lecteur  alm("ml478","ambassa","toto");
     Lecteur  ac("ml478","ambassa","toto");
 
-    Emprunt x(Date(5,5,2022),livre.getIsbn(),a.getId());
-    Emprunt f(Date(5,5,2022),livre.getIsbn(),az.getId());
-    Emprunt v(Date(5,5,2022),livre.getIsbn(),t.getId());
-    Emprunt n(Date(5,5,2022),livre.getIsbn(),at.getId());
-    Emprunt r(Date(5,5,2022),livre.getIsbn(),alm.getId());
-    Emprunt h(Date(5,5,2022),livre.getIsbn(),ac.getId());
+    Emprunt x(Date(5,5,2022),livre.getIsbn(),a);
+    Emprunt f(Date(5,5,2022),livre.getIsbn(),az);
+    Emprunt v(Date(5,5,2022),livre.getIsbn(),t);
+    Emprunt n(Date(5,5,2022),livre5.getIsbn(),at);
     
 
     livre.ajoutEmprunt(x.getID());
@@ -33,20 +31,18 @@ int main(){
     livre.ajoutEmprunt(n.getID());
 
     for(const std::string& id : livre.getanciensEmprunteur()){
+
         std::cout<<id<<" \n";
     }
+    at.ajout_isbnEmprunt(x.getisbnBook());
+    at.ajout_isbnEmprunt(n.getisbnBook());
     
-    std::cout<<"ceparations"<<"\n";
+    std::cout<<livre.getTitle()<<"\n";
+
     std::cout<<"\n";
-    livre5.ajoutEmprunt(x.getID());
-    livre5.ajoutEmprunt(r.getID());
-    livre5.ajoutEmprunt(h.getID());
-    livre5.ajoutEmprunt(f.getID());
 
-
-    for(const std::string& id : livre.getanciensEmprunteur()){
-        std::cout<<id<<" \n";
+    for(const std::string& isbn : at.getIsb_Emprunter()){
+        std::cout<<isbn<<" \n";
     }
-    
     return 0;
 }

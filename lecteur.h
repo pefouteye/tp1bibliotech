@@ -9,7 +9,7 @@ class Lecteur{
         std::string identifiant_;
         std::string nom_l;
         std::string prenom_l;
-        std::vector<std::string>isbn_emprunter;
+        std::vector<std::string> isbn_emprunter;
 
     public:
         Lecteur();
@@ -20,6 +20,10 @@ class Lecteur{
         std::string getnom()const;
 
         std::string getPrenom()const;
+
+        const std::vector<std::string>& getIsb_Emprunter() const;
+    //methodes
+        void ajout_isbnEmprunt(const std::string& isbn);
         
 };
 #endif

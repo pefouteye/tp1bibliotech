@@ -3,17 +3,16 @@
 
 #include <string>
 #include "date.h"
-#include "book.h"
 #include "lecteur.h"
 
 class Emprunt{
     private:
         Date date_emprunt_;
         std::string isbn_book_;
-        std::string id_lecteur;
+        std::string id_lecteur_;
     public:
         Emprunt();
-        Emprunt(const Date& date_emprunt,const std::string& isbn_book,const std::string& ID);
+        Emprunt(const Date& date_emprunt,const std::string& isbn_book,Lecteur& ID);
 
         Date getdateEmprunt() const;
 
