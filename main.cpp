@@ -1,9 +1,5 @@
-#include <iostream>
-#include  <string> 
 #include "auteur.h"
-#include "book.h"
-#include "emprunt.h"
-#include "lecteur.h"
+#include "biblioteque.h"
 
 
 int main(){
@@ -14,35 +10,27 @@ int main(){
     Book livre("bonjur",Autor ("e0012","Ikaru","Nakamura",Date(14,2,1992)),"japonais","action",Date (02,11,2019),"45-879-989-789-421-01");
     
     Lecteur  a("ml478","ambassa","toto");
-    Lecteur t("er123","longla","pavel");
-    Lecteur  az("ml478","ambassa","toto");
-    Lecteur  at("ml478","ambassa","toto");
-    Lecteur  alm("ml478","ambassa","toto");
-    Lecteur  ac("ml478","ambassa","toto");
+    Lecteur  k("kl478","brolin","tito");
 
     Emprunt x(Date(5,5,2022),livre.getIsbn(),a);
-    Emprunt f(Date(5,5,2022),livre.getIsbn(),az);
-    Emprunt v(Date(5,5,2022),livre.getIsbn(),t);
-    Emprunt n(Date(5,5,2022),livre5.getIsbn(),at);
+    Emprunt y(Date(5,5,2022),livre5.getIsbn(),k);
+
+    Bibliotheque b("bibliotheque");
     
+    b.ajouterLivre(livre);
+    b.ajouterLivre(livre5);
+    b.ajouterLecteur(a);
+    b.ajouterLecteur(k);
+    b.ajouterEmprunt(x);
+    b.ajouterEmprunt(y);
+    b.ajouterauteur(w);
+    b.ajouterauteur(Autor ("e0012","Ikaru","Nakamura",Date(14,2,1992)));
 
-    livre.ajoutEmprunt(x.getID());
-    livre.ajoutEmprunt(v.getID());
-    livre.ajoutEmprunt(n.getID());
+    std::cout<<"livres : "<< b.getLivres().size() <<std::endl;
 
-    for(const std::string& id : livre.getanciensEmprunteur()){
+    for(const auto& auteur : b.getauteurs()) {
 
-        std::cout<<id<<" \n";
-    }
-    at.ajout_isbnEmprunt(x.getisbnBook());
-    at.ajout_isbnEmprunt(n.getisbnBook());
-    
-    std::cout<<livre.getTitle()<<"\n";
-
-    std::cout<<"\n";
-
-    for(const std::string& isbn : at.getIsb_Emprunter()){
-        std::cout<<isbn<<" \n";
+        std::cout<<" "<<auteur.getName()<<std::endl;
     }
     return 0;
 }
